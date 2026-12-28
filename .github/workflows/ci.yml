@@ -55,7 +55,7 @@ jobs:
         run: ruff format --check analysis/
 
       - name: Run pytest
-        run: pytest analysis/test_analyze.py -v --cov=analysis
+        run: python -m pytest analysis/test_analyze.py -v --cov=analysis
 
   firmware-build:
     runs-on: ubuntu-latest
