@@ -1,6 +1,6 @@
 # Moon Patrol iBooster DAQ
 
-[![CI](https://github.com/YeeP79/can-sniffer/actions/workflows/ci.yml/badge.svg)](https://github.com/YeeP79/can-sniffer/actions/workflows/ci.yml)
+[![CI](https://github.com/buildsheet-works/can-sniffer/actions/workflows/ci.yml/badge.svg)](https://github.com/buildsheet-works/can-sniffer/actions/workflows/ci.yml)
 
 ESP32-based CAN bus sniffer and data acquisition system for reverse engineering the Bosch iBooster (Honda Accord) CAN protocol and characterizing brake system pressure response.
 
